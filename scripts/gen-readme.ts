@@ -38,6 +38,7 @@ const SOURCE_URL: Partial<Record<Company, string>> = {
   "3Blue1Brown": "https://www.3blue1brown.com",
   Stanford: "https://online.stanford.edu",
   MIT: "https://www.mit.edu",
+  Princeton: "https://www.princeton.edu",
   NBER: "https://www.nber.org",
 };
 
@@ -118,7 +119,7 @@ const PEOPLE: Company[] = [
   "Andrej Karpathy", "Lilian Weng", "Simon Willison", "Chip Huyen", "Hamel Husain",
   "Eugene Yan", "Jay Alammar", "Sebastian Raschka", "Benedict Evans", "3Blue1Brown",
 ];
-const SCHOOLS: Company[] = ["Stanford", "MIT", "NBER"];
+const SCHOOLS: Company[] = ["Stanford", "MIT", "Princeton", "NBER"];
 
 const credit = (c: Company) => {
   const site = SOURCE_URL[c] ? `[${c}](${SOURCE_URL[c]})` : c;

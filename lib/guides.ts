@@ -1546,4 +1546,66 @@ export const GUIDES: Guide[] = [
     description:
       "696k tools across 123k public mcp servers, matched against o*net job tasks. 2.6% do a complete work task. 419 of 923 occupations have no agentic tooling at all.",
   },
+
+  // ── December 2026 scout ────────────────────────────────────
+  {
+    title: "CS329Z: Engineering AI Agents",
+    company: "Stanford",
+    topic: "Agents",
+    url: "https://cs329z.stanford.edu/",
+    format: "Course",
+    year: 2026,
+    level: "build",
+    audience: "builder",
+    description:
+      "a full quarter on building agents: rag, tools, memory, multi-agent systems, evals and safety. slides, lecture videos and the build-your-own-harness homework are public.",
+  },
+  {
+    title: "Building Strong Safety Evaluations",
+    company: "Anthropic",
+    topic: "MLOps & Production",
+    url: "https://www.anthropic.com/research/building-strong-safety-evaluations",
+    format: "Web",
+    year: 2026,
+    level: "deep",
+    audience: "builder",
+    description:
+      "how to build an eval whose number means something: define what you're measuring first, check the grader against human labels, fix the analysis plan up front, report uncertainty.",
+  },
+  {
+    title: "The Components of Agent Memory",
+    company: "Anthropic",
+    topic: "Context & Harness",
+    url: "https://www.anthropic.com/research/components-of-agent-memory",
+    format: "Web",
+    year: 2026,
+    level: "deep",
+    audience: "builder",
+    description:
+      "what an agent should write down, clean up between sessions, and load every time. tested on claude, including cases where a generated wiki added nothing over plain search.",
+  },
+  {
+    title: "The Political Economy of Multi-Agent Governance",
+    company: "Anthropic",
+    topic: "Agents",
+    url: "https://www.anthropic.com/research/multi-agent-governance",
+    format: "Web",
+    year: 2026,
+    level: "deep",
+    audience: "builder",
+    description:
+      "what actually fixes agents draining shared limits, duplicating work and copying each other's mistakes. in these claude-only tests, clear rules and named owners beat charging per call.",
+  },
+  {
+    title: "Tuning Evaluation Metrics to Your Agent's Domain",
+    company: "Google",
+    topic: "MLOps & Production",
+    url: "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/",
+    format: "Blog",
+    year: 2026,
+    level: "build",
+    audience: "builder",
+    description:
+      "turning 24 agent sessions into four stable checks: code where a rule is exact, yes/no rubrics where it needs judgment, with missed failures and false alarms counted separately.",
+  },
 ];

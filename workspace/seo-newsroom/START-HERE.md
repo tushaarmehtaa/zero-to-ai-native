@@ -1,8 +1,10 @@
 # Latest scout: December 27, 2026
 
+**Follow-up, same day:** the owner approved all five candidates. They are in the catalog (134 reads, 33 sources) and the README is regenerated, on branch `claude/magical-johnson-8fg6k5`. Not deployed until merged to `main`. The archived OpenAI entries are still to do.
+
 See [the December 27 report](daily/2026-12-27.md). Zero new URLs. Five new catalog-only candidates: Stanford CS329Z (74), Anthropic's safety evaluations (73), agent memory (72) and multi-agent governance (71), and Google's domain-tuned metrics (68).
 
-Do first: regenerate the README (127 reads listed, 129 in the catalog) and deal with three OpenAI entries their publisher has archived. Both are in `queue.json`.
+Still to do: deal with three OpenAI entries their publisher has archived (`archived-openai-guides` in `queue.json`).
 
 Live site checked and healthy. Sitemap dates work correctly; the earlier "unchanged lastmod" concern is closed. The full link check was not run.
 

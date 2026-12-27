@@ -1,0 +1,5 @@
+New in Zero to AI-Native: The Components of Agent Memory, from Anthropic.
+
+It earns its place by splitting agent memory into parts you can design: what to write down, what to clean up between sessions, and what to load every time. It also shows where a generated wiki added nothing over plain search.
+
+https://www.anthropic.com/research/components-of-agent-memory

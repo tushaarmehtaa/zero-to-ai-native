@@ -1,0 +1,5 @@
+New in Zero to AI-Native: CS329Z: Engineering AI Agents, from Stanford.
+
+It earns its place by going from a bare agent loop to memory, multi-agent systems, evals and safety in one sequence. The slides, lecture videos and homework repos are public, and the first assignment is building your own agent harness.
+
+https://cs329z.stanford.edu/

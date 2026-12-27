@@ -1,0 +1,5 @@
+New in Zero to AI-Native: Building Strong Safety Evaluations, from Anthropic.
+
+It earns its place by teaching measurement, not just test-writing: define what you're measuring, check the grader against human labels, and report uncertainty. Refusal rate, for example, can give a perfect score to a model that fails someone in crisis.
+
+https://www.anthropic.com/research/building-strong-safety-evaluations

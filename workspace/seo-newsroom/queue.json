@@ -579,7 +579,7 @@
     {
       "id": "stanford-cs329z-engineering-ai-agents",
       "title": "Stanford CS329Z: Engineering AI Agents",
-      "state": "ready",
+      "state": "added",
       "score": 74,
       "source": "https://cs329z.stanford.edu/",
       "last_reviewed": "2026-12-27",
@@ -592,16 +592,16 @@
         "/curriculum/evals"
       ],
       "evidence_gaps": [
-        "Course page inspected; lectures, slides and homework repositories were not opened.",
+        "Opening of the memory lecture slides and the first homework README read; no lecture video watched.",
         "Several assigned readings are already in the catalog.",
         "Full quarter of lectures: too long for required reading."
       ],
-      "next_action": "Open one lecture and one homework repository, then admit as Stanford / Agents / Course / build / builder. No required-reading promotion."
+      "next_action": "Added to the catalog December 27 (Agents / build / builder); no curriculum promotion. Verify on production after deploy. Distribution draft at distribution/stanford-cs329z-engineering-ai-agents.txt, unsent."
     },
     {
       "id": "anthropic-building-strong-safety-evaluations",
       "title": "Building strong safety evaluations",
-      "state": "ready",
+      "state": "added",
       "score": 73,
       "source": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "last_reviewed": "2026-12-27",
@@ -616,12 +616,12 @@
         "Guidance backed by selected system-card examples, not a controlled test of the recommendations.",
         "Sample-size floors (100 multi-turn, 1,000 single-turn) are stated practice, not derived."
       ],
-      "next_action": "Admit under MLOps & Production / deep. In production, consider it for Evals go-deeper; no automatic promotion."
+      "next_action": "Added to the catalog December 27 (MLOps & Production / deep / builder); no curriculum promotion. Verify on production after deploy. Distribution draft at distribution/anthropic-building-strong-safety-evaluations.txt, unsent."
     },
     {
       "id": "anthropic-components-of-agent-memory",
       "title": "The components of agent memory",
-      "state": "ready",
+      "state": "added",
       "score": 72,
       "source": "https://www.anthropic.com/research/components-of-agent-memory",
       "last_reviewed": "2026-12-27",
@@ -637,12 +637,12 @@
         "Several results rest on one run or 24-25 questions.",
         "Dreaming is tied to a product feature; the consolidation pattern is the portable part."
       ],
-      "next_action": "Admit under Context & Harness / deep / builder. Description must state the pattern, not the product. Consider for Context Engineering go-deeper."
+      "next_action": "Added to the catalog December 27 (Context & Harness / deep / builder); no curriculum promotion. Verify on production after deploy. Distribution draft at distribution/anthropic-components-of-agent-memory.txt, unsent."
     },
     {
       "id": "anthropic-multi-agent-governance",
       "title": "The political economy of multi-agent governance",
-      "state": "ready",
+      "state": "added",
       "score": 71,
       "source": "https://www.anthropic.com/research/multi-agent-governance",
       "last_reviewed": "2026-12-27",
@@ -657,12 +657,12 @@
         "Simulated tasks; internal incidents cannot be verified externally.",
         "Reported main results differ by model."
       ],
-      "next_action": "Admit under Agents / deep / builder, or decide it should replace the September multiagent entry if one slot is preferred."
+      "next_action": "Added to the catalog December 27 (Agents / deep / builder); no curriculum promotion. Verify on production after deploy. Distribution draft at distribution/anthropic-multi-agent-governance.txt, unsent."
     },
     {
       "id": "google-domain-tuned-agent-metrics",
       "title": "Tuning evaluation metrics to your agent's domain",
-      "state": "ready",
+      "state": "added",
       "score": 68,
       "source": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/",
       "last_reviewed": "2026-12-27",
@@ -675,10 +675,9 @@
       ],
       "evidence_gaps": [
         "24 simulated sessions, 5 held back; the authors call the per-bug results directional.",
-        "Code samples bind to Google Cloud.",
-        "Closing section of the page not read."
+        "Code samples bind to Google Cloud."
       ],
-      "next_action": "Admit this or google-harness-behavioral-evals, not both."
+      "next_action": "Added to the catalog December 27 (MLOps & Production / build / builder); no curriculum promotion. Verify on production after deploy. Distribution draft at distribution/google-domain-tuned-agent-metrics.txt, unsent."
     },
     {
       "id": "archived-openai-guides",
@@ -701,17 +700,17 @@
     {
       "id": "readme-catalog-drift",
       "title": "README is two entries behind the catalog",
-      "state": "ready",
+      "state": "added",
       "score": null,
       "source": "README.md",
       "last_reviewed": "2026-12-27",
-      "decision": "README says 127 reads from 32 sources and omits HELMET and Automation's Early Footprint. The catalog and live llms.txt say 129 and 33. README is generated and was not regenerated after 24a073a.",
+      "decision": "README says 127 reads from 32 sources and omits HELMET and Automation's Early Footprint. The catalog and live llms.txt say 129 and 33. README is generated and was not regenerated after 24a073a. Regenerated December 27 with the five new entries: 134 reads, 33 sources.",
       "overlap": [
         "scripts/gen-readme.ts",
         "lib/guides.ts"
       ],
       "evidence_gaps": [],
-      "next_action": "Production session: run node --experimental-strip-types scripts/gen-readme.ts and review the diff."
+      "next_action": "Regenerate the README with every catalog change."
     }
   ]
 }
