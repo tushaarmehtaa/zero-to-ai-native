@@ -1,0 +1,5 @@
+New in Zero to AI-Native: The Political Economy of Multi-Agent Governance, from Anthropic.
+
+It earns its place by testing fixes, not just listing failures. When 50 agents shared one rate limit, a clear written rule took urgent fixes merged on time from 20% to 100%. Charging a dollar per call left it at 20%.
+
+https://www.anthropic.com/research/multi-agent-governance

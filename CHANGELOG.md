@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27
+
+- added five sources: Stanford's CS329Z on engineering agents, Anthropic on safety evaluations, agent memory and multi-agent governance, and Google on domain-tuned agent metrics; catalog now has 134 reads
+- regenerated the README, which was missing HELMET and Automation's Early Footprint, and added Princeton to its credits
+- refreshed the README banner, which still said 125 reads
+
 ## 2026-09-09
 
 - added two production engineering sources: Anthropic containment architecture and OpenAI’s in-house data agent; catalog now has 127 reads

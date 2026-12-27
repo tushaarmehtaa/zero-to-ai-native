@@ -17,7 +17,7 @@
 
 the useful explanations of ai are usually written by the people **building** it, then scattered across cdns, arxiv, lab blogs, docs, and lectures.
 
-this is a maintained path through **127 hand-picked reads** from **32 sources**. no listicles, no reuploads, no seo. just primary sources, ordered the way you'd actually learn them.
+this is a maintained path through **134 hand-picked reads** from **33 sources**. no listicles, no reuploads, no seo. just primary sources, ordered the way you'd actually learn them.
 
 maintained by [Tushar Mehta](https://x.com/tushaarmehtaa), who builds AI products and co-runs AI & Weekends, an AI builder community with 30+ hands-on events across India and 2,000+ builders.
 
@@ -76,6 +76,8 @@ then pick a topic below and go deep.
 - **[Why We Built Our Own Background Agent](https://builders.ramp.com/post/why-we-built-our-background-agent)** · [Ramp](https://ramp.com) · ✍️ blog · 2026
 - **[How To Build Agents Users Can Trust](https://builders.ramp.com/post/how-to-build-agents-users-can-trust)** · [Ramp](https://ramp.com) · ✍️ blog · 2025
 - **[Agents (Chip Huyen)](https://huyenchip.com/2025/01/07/agents.html)** · [Chip Huyen](https://huyenchip.com) · ✍️ blog · 2025
+- **[CS329Z: Engineering AI Agents](https://cs329z.stanford.edu/)** · [Stanford](https://online.stanford.edu) · 🎓 course · 2026
+- **[The Political Economy of Multi-Agent Governance](https://www.anthropic.com/research/multi-agent-governance)** · [Anthropic](https://www.anthropic.com) · 🌐 web · 2026
 
 ### 💬 Prompt Engineering
 
@@ -96,6 +98,8 @@ then pick a topic below and go deep.
 - **[Context Rot: How Input Length Hurts LLM Performance](https://www.trychroma.com/research/context-rot)** · [Chroma](https://www.trychroma.com) · 🌐 web · 2025
 - **[Chroma Context-1: Training a Self-Editing Search Agent](https://www.trychroma.com/research/context-1)** · [Chroma](https://www.trychroma.com) · 🌐 web · 2026
 - **[Prompt Injection Explained](https://simonwillison.net/2023/May/2/prompt-injection-explained/)** · [Simon Willison](https://simonwillison.net) · ✍️ blog · 2023
+- **[HELMET: Evaluating Long-Context Language Models](https://huggingface.co/blog/helmet)** · [Princeton](https://www.princeton.edu) · ✍️ blog · 2025
+- **[The Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory)** · [Anthropic](https://www.anthropic.com) · 🌐 web · 2026
 
 ### 📐 Foundations
 
@@ -182,6 +186,8 @@ then pick a topic below and go deep.
 - **[Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** · [Hamel Husain](https://hamel.dev) · ✍️ blog · 2024
 - **[A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/)** · [Hamel Husain](https://hamel.dev) · ✍️ blog · 2025
 - **[Building LLM Applications for Production](https://huyenchip.com/2023/04/11/llm-engineering.html)** · [Chip Huyen](https://huyenchip.com) · ✍️ blog · 2023
+- **[Building Strong Safety Evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)** · [Anthropic](https://www.anthropic.com) · 🌐 web · 2026
+- **[Tuning Evaluation Metrics to Your Agent's Domain](https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/)** · [Google](https://deepmind.google) · ✍️ blog · 2026
 
 ### 🛠️ Skills & Tooling
 
@@ -204,6 +210,7 @@ then pick a topic below and go deep.
 - **[The Economics of Transformative AI](https://www.nber.org/books-and-chapters/economics-transformative-ai)** · [NBER](https://www.nber.org) · 🌐 web · 2025
 - **[MS&E435: Economics of the AI Supercycle](https://www.youtube.com/watch?v=LNSvp-9b-J0)** · [Stanford](https://online.stanford.edu) · 🎥 video · 2026
 - **[AI Eats the World](https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/68348f5da204754d5222cf67/1748275041033/AI+eats+the+world.pdf)** · [Benedict Evans](https://www.ben-evans.com) · 📄 pdf · 2025
+- **[Automation's Early Footprint](https://cohere.com/blog/automations-early-footprint)** · [Cohere](https://cohere.com) · ✍️ blog · 2026
 
 ### 🔭 Perspectives & Futures
 
@@ -221,7 +228,7 @@ every link goes to a primary source. these are the people and labs who did the w
 
 **the people** · [Dario Amodei](https://darioamodei.com) ([@DarioAmodei](https://x.com/DarioAmodei)) · [Sam Altman](https://blog.samaltman.com) ([@sama](https://x.com/sama)) · [Leopold Aschenbrenner](https://situational-awareness.ai) ([@leopoldasch](https://x.com/leopoldasch)) · [Andrej Karpathy](https://karpathy.ai) ([@karpathy](https://x.com/karpathy)) · [Lilian Weng](https://lilianweng.github.io) ([@lilianweng](https://x.com/lilianweng)) · [Simon Willison](https://simonwillison.net) ([@simonw](https://x.com/simonw)) · [Chip Huyen](https://huyenchip.com) ([@chipro](https://x.com/chipro)) · [Hamel Husain](https://hamel.dev) ([@HamelHusain](https://x.com/HamelHusain)) · [Eugene Yan](https://eugeneyan.com) ([@eugeneyan](https://x.com/eugeneyan)) · [Jay Alammar](https://jalammar.github.io) ([@JayAlammar](https://x.com/JayAlammar)) · [Sebastian Raschka](https://sebastianraschka.com) ([@rasbt](https://x.com/rasbt)) · [Benedict Evans](https://www.ben-evans.com) ([@benedictevans](https://x.com/benedictevans)) · [3Blue1Brown](https://www.3blue1brown.com) ([@3blue1brown](https://x.com/3blue1brown))
 
-**the schools** · [Stanford](https://online.stanford.edu) · [MIT](https://www.mit.edu) · [NBER](https://www.nber.org)
+**the schools** · [Stanford](https://online.stanford.edu) · [MIT](https://www.mit.edu) · [Princeton](https://www.princeton.edu) · [NBER](https://www.nber.org)
 
 ## ✍️ contributing
 

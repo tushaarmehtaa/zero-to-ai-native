@@ -1,4 +1,20 @@
-# Latest scout: September 15, 2026
+# Latest scout: December 27, 2026
+
+**Follow-up, same day:** the owner approved all five candidates. They are in the catalog (134 reads, 33 sources) and the README is regenerated, on branch `claude/magical-johnson-8fg6k5`. Not deployed until merged to `main`. The archived OpenAI entries are still to do.
+
+See [the December 27 report](daily/2026-12-27.md). Zero new URLs. Five new catalog-only candidates: Stanford CS329Z (74), Anthropic's safety evaluations (73), agent memory (72) and multi-agent governance (71), and Google's domain-tuned metrics (68).
+
+Still to do: deal with three OpenAI entries their publisher has archived (`archived-openai-guides` in `queue.json`).
+
+Live site checked and healthy. Sitemap dates work correctly; the earlier "unchanged lastmod" concern is closed. The full link check was not run.
+
+Needed from the owner: a current Search Console export, and confirmation that the local `/guides` work and September 13 reports still exist, since neither is in this repository.
+
+Next scout: `run scout`.
+
+---
+
+## Previous scout: September 15, 2026
 
 See [the September 15 report](daily/2026-09-15.md). Zero new URLs. Two new catalog-only candidates: Cohere Labs' Automation's Early Footprint (73, ready) and Microsoft Research's Orchard (67, ready). HELMET stays the top catalog candidate (74). This run swept the primary sources the previous two runs left uncovered: Meta, Microsoft, Mistral, Cohere and the OpenAI developer blog. Catalog validator passes: 127 guides, eight modules, six rungs. Link checker passes clean: 127 links, zero broken, zero access-blocked — an improvement on September 9, when one Medium link was blocked.
 

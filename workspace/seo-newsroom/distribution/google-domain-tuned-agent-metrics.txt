@@ -1,0 +1,5 @@
+New in Zero to AI-Native: Tuning Evaluation Metrics to Your Agent's Domain, from Google.
+
+It earns its place with a worked example: 24 agent sessions become four checks, using code for exact rules and yes/no rubrics for judgment. Across three repeat runs, sessions with a changed verdict fell from 7 to 1.
+
+https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/
