@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-15",
+  "updated_at": "2026-12-27",
   "items": [
     {
       "id": "broken-link-the-intelligence-age",
@@ -25,7 +25,8 @@
         "/curriculum",
         "all 8 /curriculum/[slug] routes"
       ],
-      "next_action": "Verified live: derived llms.txt reports 127 reads and 32 sources; sitemap has ten URLs. Unknown dates are omitted when git history is unavailable."
+      "next_action": "Reverified live December 27: all ten lastmod values equal the last commit (24a073a), so the date tracking works. Dates looked unchanged across the September scouts because nothing had been committed.",
+      "last_reviewed": "2026-12-27"
     },
     {
       "id": "trustworthy-agents-in-practice",
@@ -145,7 +146,7 @@
       "id": "helmet-long-context-evaluation",
       "title": "HELMET: evaluating long-context language models",
       "score": 74,
-      "state": "added",
+      "state": "verified",
       "source": "https://huggingface.co/blog/helmet",
       "decision": "Admitted to the catalog September 15. Authorship verified firsthand: the Hugging Face blog post is written by the HELMET authors themselves (Howard Yen, Tianyu Gao, Danqi Chen and colleagues at Princeton NLP and Intel), not by HF staff, so it satisfies the source rule. Paper arxiv.org/abs/2410.02694 and repo princeton-nlp/HELMET both resolve. Filed as Princeton / Context & Harness / deep / builder. No curriculum promotion.",
       "overlap": [
@@ -153,8 +154,8 @@
         "/curriculum/retrieval-rag",
         "Context Rot"
       ],
-      "next_action": "Verify on production after deploy. Distribution draft written at distribution/helmet-long-context-evaluation.txt, unsent.",
-      "last_reviewed": "2026-09-15"
+      "next_action": "Verified live December 27: listed on the homepage; llms.txt reports 129 reads, 33 sources. Distribution draft remains unsent.",
+      "last_reviewed": "2026-12-27"
     },
     {
       "id": "rteb-retrieval-generalization",
@@ -476,11 +477,11 @@
     {
       "id": "google-harness-behavioral-evals",
       "title": "The anatomy of harness engineering: behavioral evals for coding agents",
-      "state": "ready",
+      "state": "watchlist",
       "score": 66,
       "source": "https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/",
-      "last_reviewed": "2026-09-13",
-      "decision": "Catalog-only candidate. Official Google engineering authors describe behavioral evals that assert on intermediate tool calls and file edits, a three-step failure-mode iteration loop, and batch runs over single trials. Distinct from the existing harness entries, which cover harness structure rather than how to test harness changes.",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate. Official Google engineering authors describe behavioral evals that assert on intermediate tool calls and file edits, a three-step failure-mode iteration loop, and batch runs over single trials. Distinct from the existing harness entries, which cover harness structure rather than how to test harness changes. December 27: moved to watchlist; google-domain-tuned-agent-metrics teaches agent evals with measured results.",
       "overlap": [
         "Harness Design for Long-Running Application Development",
         "Harness Engineering: Leveraging Codex in an Agent-First World",
@@ -498,10 +499,10 @@
     {
       "id": "cohere-automation-early-footprint",
       "title": "Automation's Early Footprint: where agentic tools actually exist",
-      "state": "added",
+      "state": "verified",
       "score": 73,
       "source": "https://cohere.com/blog/automations-early-footprint",
-      "last_reviewed": "2026-09-15",
+      "last_reviewed": "2026-12-27",
       "decision": "Admitted to the catalog September 15. Dataset verified firsthand: CohereLabs/ate resolves on Hugging Face with a 694k-row onet_matches subset carrying per-pair cosine similarity and good/partial/bad match ratings. The dataset card itself is thin on collection methodology; the article carries it. Filed as Cohere / Research & Economics / deep / founder, the first Cohere entry in the catalog. No curriculum promotion.",
       "overlap": [
         "Situational Awareness",
@@ -515,7 +516,7 @@
         "O*NET matching is LLM-based and carries its own error; nobody here has audited it.",
         "Published by a lab with a commercial position in the agent ecosystem."
       ],
-      "next_action": "Verify on production after deploy. Distribution draft written at distribution/cohere-automation-early-footprint.txt, unsent."
+      "next_action": "Verified live December 27: listed on the homepage; llms.txt reports 129 reads, 33 sources. Distribution draft remains unsent."
     },
     {
       "id": "microsoft-orchard-agentic-framework",
@@ -574,6 +575,143 @@
         "app/guides/"
       ],
       "next_action": "Owner decision in a production session: either start a server inside the script, fail with a clear message naming the prerequisite, or leave it as a manual-only check. No scout change."
+    },
+    {
+      "id": "stanford-cs329z-engineering-ai-agents",
+      "title": "Stanford CS329Z: Engineering AI Agents",
+      "state": "ready",
+      "score": 74,
+      "source": "https://cs329z.stanford.edu/",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate. Official Fall 2026 course page links public slides and YouTube videos for nearly every session, plus two public homework repositories, covering RAG, tools, design patterns, memory, multi-agent systems, optimization, evals, safety and coding agents. The catalog has no university course devoted to building agents.",
+      "overlap": [
+        "AI Agents Course",
+        "AI Agents for Beginners",
+        "CS153: Frontier Systems",
+        "/curriculum/agents",
+        "/curriculum/evals"
+      ],
+      "evidence_gaps": [
+        "Course page inspected; lectures, slides and homework repositories were not opened.",
+        "Several assigned readings are already in the catalog.",
+        "Full quarter of lectures: too long for required reading."
+      ],
+      "next_action": "Open one lecture and one homework repository, then admit as Stanford / Agents / Course / build / builder. No required-reading promotion."
+    },
+    {
+      "id": "anthropic-building-strong-safety-evaluations",
+      "title": "Building strong safety evaluations",
+      "state": "ready",
+      "score": 73,
+      "source": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate, read in full. Teaches measurement method: construct validity, observational vs causal design, grader calibration against human labels corrected for chance, preregistration, sample-size floors and reporting uncertainty. Existing eval readings cover capability evals and product error analysis, not these statistics.",
+      "overlap": [
+        "Demystifying Evals for AI Agents",
+        "Piloting the World's First Double-Blind AI Evaluations",
+        "/curriculum/evals",
+        "/curriculum/safety-governance"
+      ],
+      "evidence_gaps": [
+        "Guidance backed by selected system-card examples, not a controlled test of the recommendations.",
+        "Sample-size floors (100 multi-turn, 1,000 single-turn) are stated practice, not derived."
+      ],
+      "next_action": "Admit under MLOps & Production / deep. In production, consider it for Evals go-deeper; no automatic promotion."
+    },
+    {
+      "id": "anthropic-components-of-agent-memory",
+      "title": "The components of agent memory",
+      "state": "ready",
+      "score": 72,
+      "source": "https://www.anthropic.com/research/components-of-agent-memory",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate, read in full. Fills a real gap: no catalog entry is dedicated to agent memory. Separates memory notes, offline consolidation, linked representations and the small always-loaded layer, with tests that include cases where the wiki did not help.",
+      "overlap": [
+        "Effective Context Engineering for AI Agents",
+        "LLM Powered Autonomous Agents",
+        "Context Rot",
+        "/curriculum/context-engineering"
+      ],
+      "evidence_gaps": [
+        "Claude-only experiments on Anthropic products.",
+        "Several results rest on one run or 24-25 questions.",
+        "Dreaming is tied to a product feature; the consolidation pattern is the portable part."
+      ],
+      "next_action": "Admit under Context & Harness / deep / builder. Description must state the pattern, not the product. Consider for Context Engineering go-deeper."
+    },
+    {
+      "id": "anthropic-multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "state": "ready",
+      "score": 71,
+      "source": "https://www.anthropic.com/research/multi-agent-governance",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate; main text read, appendices and code not. Controlled tests of fixes for collective failures: shared rate limits, rule build-up, duplicate work, herding, free riding. Prescriptive rules and named owners worked; per-call charges and peer sanctions mostly did not. Complements the existing multiagent entry, which documents the failures rather than comparing fixes.",
+      "overlap": [
+        "Patterns and Problems in Multiagent Systems",
+        "Towards a Science of Scaling Agent Systems",
+        "/curriculum/agents"
+      ],
+      "evidence_gaps": [
+        "Claude-only; single-model teams.",
+        "Simulated tasks; internal incidents cannot be verified externally.",
+        "Reported main results differ by model."
+      ],
+      "next_action": "Admit under Agents / deep / builder, or decide it should replace the September multiagent entry if one slot is preferred."
+    },
+    {
+      "id": "google-domain-tuned-agent-metrics",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "state": "ready",
+      "score": 68,
+      "source": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog-only candidate. Worked example on 24 sessions: code checks for trace rules, fixed yes/no rubrics for judgment, failures caught and passes kept counted separately. Verdict flips across three runs fell from 7 sessions to 1. Preferred over google-harness-behavioral-evals because it reports measured results.",
+      "overlap": [
+        "google-harness-behavioral-evals",
+        "Your AI Product Needs Evals",
+        "Demystifying Evals for AI Agents",
+        "/curriculum/evals"
+      ],
+      "evidence_gaps": [
+        "24 simulated sessions, 5 held back; the authors call the per-bug results directional.",
+        "Code samples bind to Google Cloud.",
+        "Closing section of the page not read."
+      ],
+      "next_action": "Admit this or google-harness-behavioral-evals, not both."
+    },
+    {
+      "id": "archived-openai-guides",
+      "title": "Three OpenAI catalog entries are now archived by their publisher",
+      "state": "ready",
+      "score": null,
+      "source": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
+      "last_reviewed": "2026-12-27",
+      "decision": "Catalog maintenance. Fine-tuning Best Practices now says the self-serve fine-tuning API shut down December 15, 2026 and labels its advice archived. The GPT-5 and GPT-4.1 prompting guides are marked archived and read-only; gpt-4.1 shuts down in the API January 14, 2027. None is used in the curriculum or ladder.",
+      "overlap": [
+        "Fine-tuning Best Practices",
+        "GPT-5 Prompting Guide",
+        "GPT-4.1 Prompting Guide"
+      ],
+      "evidence_gaps": [
+        "No replacement fine-tuning source has been researched."
+      ],
+      "next_action": "Production session: remove Fine-tuning Best Practices or relabel it as historical; keep at most one of the two prompting guides. OpenAI Model Spec also links the December 2025 version while October 29, 2026 is current."
+    },
+    {
+      "id": "readme-catalog-drift",
+      "title": "README is two entries behind the catalog",
+      "state": "ready",
+      "score": null,
+      "source": "README.md",
+      "last_reviewed": "2026-12-27",
+      "decision": "README says 127 reads from 32 sources and omits HELMET and Automation's Early Footprint. The catalog and live llms.txt say 129 and 33. README is generated and was not regenerated after 24a073a.",
+      "overlap": [
+        "scripts/gen-readme.ts",
+        "lib/guides.ts"
+      ],
+      "evidence_gaps": [],
+      "next_action": "Production session: run node --experimental-strip-types scripts/gen-readme.ts and review the diff."
     }
   ]
 }

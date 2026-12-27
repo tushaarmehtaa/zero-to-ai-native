@@ -23,3 +23,11 @@ Add owner-supplied workshop notes, participant questions, candidate sources, Sea
 - `npm run check:guides` needs a dev server on 3019; queued as `check-guides-requires-dev-server`.
 - University course pages not swept this run.
 - No new owner input required.
+
+## December 27 scout
+
+- Needed: a current Search Console export. The September 11 baseline is the latest.
+- Needed: confirm the local `/guides` work and September 13 reports still exist; they are not in this repository.
+- Read before scoring: Google Cloud's guardrails for multi-agent coding; OpenAI's Performance Factory.
+- Run `npm run check:links` from a machine with open network access.
+- `openai.com` is readable through a third-party reader, which settles the September 15 question about dropping it.
